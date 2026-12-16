@@ -2,6 +2,18 @@ apiVersion: v1
 entries:
   kubearmor:
   - apiVersion: v2
+    appVersion: v1.7.8
+    created: "2026-12-16T12:14:03.465782132Z"
+    description: A Helm chart for Kubearmor on Kubernetes
+    digest: 3daabfc63a66caa66194572a8e7470d2f5f2de12332d4b9cc86da77e714df3af
+    home: https://github.com/kubearmor/KubeArmor
+    icon: https://github.com/kubearmor/KubeArmor/blob/main/.gitbook/assets/logo.png?raw=true
+    name: kubearmor
+    type: application
+    urls:
+    - https://kubearmor.github.io/charts/kubearmor-v1.7.8.tgz
+    version: v1.7.8
+  - apiVersion: v2
     appVersion: v1.7.7
     created: "2026-11-24T11:50:56.321520858Z"
     description: A Helm chart for Kubearmor on Kubernetes
@@ -483,6 +495,16 @@ entries:
     version: v0.9
   kubearmor-operator:
   - apiVersion: v2
+    appVersion: v1.7.8
+    created: "2026-12-16T12:14:03.462693905Z"
+    description: A Helm chart for kubearmor operator
+    digest: f749fbba5e01bc8a990dd3f740ce48755122d7752be55de663b69b391990ee3a
+    name: kubearmor-operator
+    type: application
+    urls:
+    - https://kubearmor.github.io/charts/kubearmor-operator-v1.7.8.tgz
+    version: v1.7.8
+  - apiVersion: v2
     appVersion: v1.7.7
     created: "2026-11-24T11:50:56.318651462Z"
     description: A Helm chart for kubearmor operator
@@ -883,4 +905,4 @@ entries:
     urls:
     - https://kubearmor.github.io/charts/sidekick-v0.1.tgz
     version: v0.1
-generated: "2026-11-24T11:50:56.316831582Z"
+generated: "2026-12-16T12:14:03.46192299Z"
